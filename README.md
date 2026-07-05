@@ -1,0 +1,2 @@
+# XHDZ-2315
+Piezo Buzzer 3-12V DC 75DB
